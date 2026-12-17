@@ -33,6 +33,17 @@ option `unit`, word for word, are: `number`, `combin`, `builtins`, `tokens`, `in
 author first: its unit, its cases in `harness/c/generate.c`, the two drivers, its line in `port/LEAVES.md`. **The
 cutter writes no task for a leaf the judge has no unit for.**
 
+## The judge's times: opened without `measure`
+
+The project opens without `hive measure`, on the architect's word (decided in the setting-up conversation, before the first run), for two reasons: the tip holds no leaf yet, so `measure` has
+nothing to judge and gives no figure ("A reference tip refused as a candidate (its unit not written yet) gives no
+figure", `docs/hosting.md`, "Measuring a project"); and the architect's machine has no `sudo` rule for it. There is no
+step to measure (every goal is « correct »). The bounds of `bee/reference/project.json` and `judge.timeout_seconds`
+are those of a project of the same kind (cjsonRustBee), which the doctor holds against each other (worst case 1730 s of
+the 2280 s a judgement is given). What is then not known: the judge's real times on GitHub's runner. The first runs
+show them: refusals for time, or a judgement near its time, are the sign to raise a bound. `measure` is run once a
+leaf is accepted (and the architect has a Linux machine with the `mount` rule, or another one).
+
 ## What each leaf is, and where the work is
 
 - `number`: the original's `parse_number` (decimal and hexadecimal numbers read by hand; an exponent only where digits
