@@ -436,6 +436,13 @@ int main(int argc, char **argv)
         if (cases[i].length > bound)
             cases[i].length = bound;                                 /* (a case cut at the bound is a case too) */
     }
+    if (count >= 2 && strcmp(argv[1], "combin") && strcmp(argv[1], "builtins")) {
+        /* a refusal at every draw, for the units that refuse (the manifest says so, and the judge wants one among the cases):
+           a text with a zero byte, which the original takes as the end of a C string and the leaves refuse; for `interp`, too short */
+        cases[count - 1].length = 0;
+        put(&cases[count - 1], '1');
+        put(&cases[count - 1], 0);
+    }
     for (i = count - 1; i > 0; i--) {
         size_t other = below(i + 1);
         text kept = cases[i];

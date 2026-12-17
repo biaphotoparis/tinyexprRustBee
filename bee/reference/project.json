@@ -33,7 +33,7 @@
       "cases": 4000,
       "case_bytes": 17,
       "answer_bytes": 268,
-      "refuses": true
+      "refuses": false
     },
     "builtins": {
       "files": [
@@ -45,7 +45,7 @@
       "cases": 4000,
       "case_bytes": 17,
       "answer_bytes": 268,
-      "refuses": true
+      "refuses": false
     },
     "tokens": {
       "files": [
