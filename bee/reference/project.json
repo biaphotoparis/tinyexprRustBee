@@ -1,0 +1,84 @@
+{
+  "image": "rust",
+  "reference": [
+    "reference",
+    "harness/c",
+    "bee/reference"
+  ],
+  "skeleton": [
+    "port/src/lib.rs",
+    "harness/rust",
+    "bee/reference/build-unit"
+  ],
+  "units": {
+    "number": {
+      "files": [
+        "port/src/number.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 4000,
+      "case_bytes": 64,
+      "answer_bytes": 832,
+      "refuses": true
+    },
+    "combin": {
+      "files": [
+        "port/src/combin.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 4000,
+      "case_bytes": 17,
+      "answer_bytes": 268,
+      "refuses": true
+    },
+    "builtins": {
+      "files": [
+        "port/src/builtins.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 4000,
+      "case_bytes": 17,
+      "answer_bytes": 268,
+      "refuses": true
+    },
+    "tokens": {
+      "files": [
+        "port/src/tokens.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 256,
+      "answer_bytes": 3136,
+      "refuses": true
+    },
+    "interp": {
+      "files": [
+        "port/src/interp.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 1199,
+      "answer_bytes": 14452,
+      "refuses": true
+    }
+  },
+  "variants": 3,
+  "runs": 2,
+  "build_seconds": 120,
+  "run_seconds": 20,
+  "reference_seconds": 120,
+  "memory_mb": 1024,
+  "build_processes": 128,
+  "output_mb": 64,
+  "unit_bytes": 65536
+}
