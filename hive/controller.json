@@ -1,2 +1,2 @@
-{"publish": "yes", "revert": "yes", "cut": "no", "recut_released": "ask", "records_cross": "no", "regressions": "yes",
+{"publish": "no", "revert": "yes", "cut": "no", "recut_released": "ask", "records_cross": "no", "regressions": "yes",
  "pin": "ask", "measure": "ask", "alarm_hours": 6, "report": "daily", "paused": "no"}
